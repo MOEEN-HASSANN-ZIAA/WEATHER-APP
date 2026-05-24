@@ -1,0 +1,35 @@
+{
+    "name": "Canyon Weather",
+    "short_name": "Canyon",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F7EFE7",
+    "theme_color": "#B55A32",
+    "description": "Canyon-themed AI weather demo",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
